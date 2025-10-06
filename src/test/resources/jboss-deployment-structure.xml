@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<jboss-deployment-structure>
+	<deployment>
+		<exclusions>
+		</exclusions>
+		<dependencies>
+		</dependencies>
+	</deployment>
+</jboss-deployment-structure>
+
+ 
+
+ 

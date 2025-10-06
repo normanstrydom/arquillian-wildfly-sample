@@ -1,0 +1,12 @@
+<arquillian xmlns="http://jboss.org/schema/arquillian">
+	<container qualifier="wildfly-remote" default="true">
+		<configuration>
+			<property name="managementAddress">${wildfly-remote.managementAddress}</property>
+			<property name="managementPort">${wildfly-remote.managementPort}</property>
+			<property name="username">${wildfly-remote.username}</property>
+			<property name="password">${wildfly-remote.password}</property>
+			<property name="protocol">http</property>
+		</configuration>
+	</container>
+</arquillian>
+
