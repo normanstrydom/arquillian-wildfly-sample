@@ -1,0 +1,1 @@
+# arquillian-wildfly-sample
